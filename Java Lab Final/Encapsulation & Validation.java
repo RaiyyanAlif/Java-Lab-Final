@@ -44,12 +44,13 @@ class Student {
     }
 
     public static void main(String[] args) {
-        Student s1 = new Student(101, "Alice", 3.5);
+        Student s1 = new Student(101, "Rakib_Nana", 3.69);
         s1.display();
         System.out.println();
-        Student s2 = new Student(102, "Bob", 4.5);
+        Student s2 = new Student(102, "OstadJi", 1.69);
         s2.display();
-        s1.setCgpa(4.1);
+        s1.setCgpa(4.0);
         s1.display();
     }
 }
+
